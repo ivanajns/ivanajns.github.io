@@ -2,13 +2,12 @@
 import { projects } from "./Projects";
 import ProjectsGrid from "./ProjectsGrid";
 ---
-
-<div class="bg-white/80 backdrop-blur-lg rounded-3xl p-6 shadow-xl h-full min-h-0 border border-white/60 hover:-translate-y-1 hover:shadow-2xl transition-all duration-300 flex flex-col">
+<div class="bg-white/80 backdrop-blur-lg rounded-3xl p-6 shadow-xl h-full border border-white/60 hover:-translate-y-1 hover:shadow-2xl transition-all duration-300 flex flex-col">
   <div class="mb-6 pb-4 border-b border-blue-100 shrink-0">
     <h3 class="text-2xl font-semibold text-blue-900 tracking-wide">Portfolio</h3>
   </div>
 
-  <div class="flex-1 min-h-0">
+  <div class="flex-1 flex flex-col min-h-0">
     <ProjectsGrid client:load projects={projects} />
   </div>
 </div>

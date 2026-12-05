@@ -31,7 +31,7 @@ export default function ProjectsGrid({ projects }: Props) {
   return (
     <>
       {/* Card grid */}
-      <div className="grid-rows-3 gap-4">
+      <div className="grid h-full grid-rows-3 gap-4">
         {projects.map((project) => {
           if (project.id === 2) {
             return (

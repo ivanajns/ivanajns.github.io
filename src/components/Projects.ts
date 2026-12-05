@@ -16,7 +16,7 @@ export const projects: Project[] = [
   },*/
   {
     id: 2,
-    title: "End-to-End Revenue Analytics Engineering Demo",
+    title: "End-to-End Revenue Analytics Github Demo",
     description: "",
     results: "",
     image: project3Src.src,

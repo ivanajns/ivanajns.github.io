@@ -34,7 +34,7 @@ export const projects: Project[] = [
   },
   {
     id: 2,
-    title: "End-to-End Sales Analytics Engineering Demo",
+    title: "End-to-End Revenue Analytics Engineering Demo",
     description: "",
     results: "",
     image: project3Src.src,

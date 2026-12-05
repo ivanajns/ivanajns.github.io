@@ -5,7 +5,7 @@ import project3Src from "../img/project-3.png";
 import strategic2Src from "../img/strategic-2.png";
 
 export const projects: Project[] = [
-  {
+  /*{
     id: 1,
     title: "From Fragmented Metrics to Decision Infrastructure: An Analytics Maturity Curve",
     description: "Presented this analytics maturity curve to senior leadership to show the value added as organizations move from fragmented, report-level logic to a governed analytics environment where trusted data is built directly into decision-making. The progression is not just about upgrading the technology with a modern platform; it is about centralizing business logic, creating reusable architecture, and building enough trust in the data so that leaders can spend less time debating numbers and more time acting on them.",
@@ -13,6 +13,15 @@ export const projects: Project[] = [
     image: strategic2Src.src,
     tags: ["Analytics Transformation", "Decision Enablement"],
     featured: false
+  },*/
+  {
+    id: 2,
+    title: "End-to-End Revenue Analytics Engineering Demo",
+    description: "",
+    results: "",
+    image: project3Src.src,
+    tags: ["Enterprise Analytics Architecture", "Business Analytics"],
+    featured: true  
   },
   {
     id: 3,
@@ -30,15 +39,6 @@ export const projects: Project[] = [
     results: "The process dropped from up to eight hours of manual reconciliation each close to an automated self-service workflow. Finance leaders can now review, filter, and export their own analysis directly from the app, while centralized logic applies the same business rules each cycle. Every edit and approval is captured in the audit trail, reducing manual work and improving control.",
     image: project1Src.src,
     tags: ["Self-Service Analytics Product", "End-To-End Data Solution"],
-    featured: true
-  },
-  {
-    id: 2,
-    title: "End-to-End Revenue Analytics Engineering Demo",
-    description: "",
-    results: "",
-    image: project3Src.src,
-    tags: ["Enterprise Analytics Architecture", "Business Analytics"],
     featured: true
   }
 ];

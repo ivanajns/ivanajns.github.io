@@ -79,7 +79,7 @@ export default function ProjectsGrid({ projects }: Props) {
               onClick={() => setActiveProject(project)}
               className="w-full text-left bg-gradient-to-br from-blue-50 to-white p-4 rounded-2xl hover:shadow-lg transition-all duration-300 group"
             >
-              <div className="flex items-start gap-4">
+              <div className="flex items-center gap-4 h-full">
                 <img
                   src={project.image}
                   alt={project.title}

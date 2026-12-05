@@ -20,7 +20,7 @@ export const projects: Project[] = [
     description: "",
     results: "",
     image: project3Src.src,
-    tags: ["Enterprise Analytics Architecture", "Business Analytics"],
+    tags: ["Analytics Engineering", "Business Analytics"],
     featured: true  
   },
   {
